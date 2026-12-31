@@ -1,0 +1,229 @@
+{
+  "format": 1,
+  "name": "Maestro 2KB",
+  "license": "CERN-OHL-P-2.0",
+  "author": "3D New Era AI",
+  "firmware": "maestro.hex",
+  "source": "maestro.c",
+  "repository": "leandrodaf/maestro-2kb",
+  "parts": [
+    {
+      "id": "KP1",
+      "kind": "keypad",
+      "legs": [
+        "g10",
+        "g11",
+        "g12",
+        "g13",
+        "g14",
+        "g15",
+        "g16",
+        "g17"
+      ],
+      "name": "Play here"
+    },
+    {
+      "id": "OLED1",
+      "kind": "oled",
+      "legs": [
+        "d5",
+        "d4",
+        "d3",
+        "d2"
+      ],
+      "name": "Display"
+    },
+    {
+      "id": "R1",
+      "kind": "potentiometer",
+      "ohms": 10000.0,
+      "turn": 0.45,
+      "legs": [
+        "b5",
+        "b6",
+        "b7"
+      ],
+      "name": "Heat"
+    },
+    {
+      "id": "S1",
+      "kind": "button",
+      "legs": [
+        "f9",
+        "e9"
+      ],
+      "name": "More"
+    },
+    {
+      "id": "S2",
+      "kind": "button",
+      "legs": [
+        "f5",
+        "e5"
+      ],
+      "name": "Less"
+    },
+    {
+      "id": "S3",
+      "kind": "button",
+      "legs": [
+        "e25",
+        "f25"
+      ],
+      "name": "Next"
+    },
+    {
+      "id": "R2",
+      "kind": "resistor",
+      "ohms": 100.0,
+      "legs": [
+        "f18",
+        "f22"
+      ]
+    },
+    {
+      "id": "B1",
+      "kind": "passive_buzzer",
+      "legs": [
+        "j22",
+        "j25"
+      ]
+    },
+    {
+      "id": "R3",
+      "kind": "resistor",
+      "ohms": 470.0,
+      "legs": [
+        "d12",
+        "d8"
+      ]
+    },
+    {
+      "id": "PX1",
+      "kind": "ws2812",
+      "legs": [
+        "a7",
+        "a8",
+        "a9"
+      ],
+      "name": "Attention"
+    }
+  ],
+  "wires": [
+    {
+      "from": "D2",
+      "to": "j10",
+      "color": "#e0a526"
+    },
+    {
+      "from": "D3",
+      "to": "j11",
+      "color": "#3f7fd9"
+    },
+    {
+      "from": "D4",
+      "to": "j12",
+      "color": "#3aa861"
+    },
+    {
+      "from": "D5",
+      "to": "j13",
+      "color": "#b45bd0"
+    },
+    {
+      "from": "D6",
+      "to": "e12",
+      "color": "#e8752f"
+    },
+    {
+      "from": "D7",
+      "to": "j14",
+      "color": "#2fb3b8"
+    },
+    {
+      "from": "D8",
+      "to": "j15",
+      "color": "#e36aa0"
+    },
+    {
+      "from": "D9",
+      "to": "j18",
+      "color": "#e0a526"
+    },
+    {
+      "from": "D10",
+      "to": "j16",
+      "color": "#3f7fd9"
+    },
+    {
+      "from": "D11",
+      "to": "j17",
+      "color": "#3aa861"
+    },
+    {
+      "from": "D12",
+      "to": "d25",
+      "color": "#b45bd0"
+    },
+    {
+      "from": "A0",
+      "to": "d6",
+      "color": "#e8752f"
+    },
+    {
+      "from": "A1",
+      "to": "g9",
+      "color": "#2fb3b8"
+    },
+    {
+      "from": "A2",
+      "to": "g5",
+      "color": "#e36aa0"
+    },
+    {
+      "from": "A4",
+      "to": "e2",
+      "color": "#e0a526"
+    },
+    {
+      "from": "A5",
+      "to": "e3",
+      "color": "#3f7fd9"
+    },
+    {
+      "from": "GND2",
+      "to": "B-1",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "a5",
+      "to": "B-6",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "b9",
+      "to": "B-18",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "g25",
+      "to": "B-25",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "5V",
+      "to": "B+1",
+      "color": "#d83a34"
+    },
+    {
+      "from": "e4",
+      "to": "B+6",
+      "color": "#d83a34"
+    },
+    {
+      "from": "d7",
+      "to": "B+18",
+      "color": "#d83a34"
+    }
+  ]
+}
