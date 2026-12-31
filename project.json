@@ -8,21 +8,6 @@
   "repository": "leandrodaf/maestro-2kb",
   "parts": [
     {
-      "id": "KP1",
-      "kind": "keypad",
-      "legs": [
-        "g10",
-        "g11",
-        "g12",
-        "g13",
-        "g14",
-        "g15",
-        "g16",
-        "g17"
-      ],
-      "name": "Play here"
-    },
-    {
       "id": "OLED1",
       "kind": "oled",
       "legs": [

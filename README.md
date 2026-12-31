@@ -24,7 +24,6 @@ A circuit made with [Protobench](https://github.com/3dneweraai/protobench), whic
 | ---: | --- | --- |
 | 1 | Arduino Uno R3, with its USB cable |  |
 | 1 | Breadboard, 400 points |  |
-| 1 | Membrane keypad 4 × 4 | Play here (KP1) |
 | 1 | OLED display 128 × 64, I²C (SSD1306) | Display (OLED1) |
 | 1 | Potentiometer 10 kΩ | Heat (R1) |
 | 3 | Push button | More (S1), Less (S2), Next (S3) |
@@ -32,23 +31,15 @@ A circuit made with [Protobench](https://github.com/3dneweraai/protobench), whic
 | 1 | Passive buzzer | B1 |
 | 1 | Resistor 470 Ω | R3 |
 | 1 | Light stick, 8 × WS2812B | Attention (PX1) |
-| 31 | Jumper wires, male to male | 4 black, 3 red, 3 yellow, 3 blue, 2 green, 2 purple, 2 orange, 2 teal, 2 pink, for Play here (KP1) |
+| 23 | Jumper wires, male to male | 4 black, 3 red, 3 yellow, 3 blue, 2 green, 2 purple, 2 orange, 2 teal, 2 pink |
 | 4 | Jumper wires, male to female | for Display (OLED1) |
 
-[Where to buy](https://protobench.3dneweraai.com/shop/#uno=1&breadboard=1&keypad=1&oled=1&potentiometer:10%20k%CE%A9=1&button=3&resistor:100%20%CE%A9=1&passive_buzzer=1&resistor:470%20%CE%A9=1&ws2812=1&jumper:male-male=31&jumper:male-female=4): a page with this list, and the stores that have each thing.
+[Where to buy](https://protobench.3dneweraai.com/shop/#uno=1&breadboard=1&oled=1&potentiometer:10%20k%CE%A9=1&button=3&resistor:100%20%CE%A9=1&passive_buzzer=1&resistor:470%20%CE%A9=1&ws2812=1&jumper:male-male=23&jumper:male-female=4): a page with this list, and the stores that have each thing.
 
 ## How to wire it
 
 | Part | Leg | Goes in | Joined to |
 | --- | --- | --- | --- |
-| **Play here (KP1)** Membrane keypad 4 × 4 | R1 | hole g10 | pin D2 |
-|  | R2 | hole g11 | pin D3 |
-|  | R3 | hole g12 | pin D4 |
-|  | R4 | hole g13 | pin D5 |
-|  | C1 | hole g14 | pin D7 |
-|  | C2 | hole g15 | pin D8 |
-|  | C3 | hole g16 | pin D10 |
-|  | C4 | hole g17 | pin D11 |
 | **Display (OLED1)** OLED display 128 × 64, I²C (SSD1306) | GND | hole d5 | GND |
 |  | VCC | hole d4 | 5V |
 |  | SCL | hole d3 | pin A5 |
